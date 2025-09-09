@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base dark theme -->
+    <style name="Base.Theme.BinnyAppKt" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme colors here -->
+        <item name="colorPrimary">@color/my_dark_primary</item>
+        <item name="colorOnPrimary">@color/my_dark_onPrimary</item>
+        <item name="colorSecondary">@color/my_dark_secondary</item>
+        <item name="colorOnSecondary">@color/my_dark_onSecondary</item>
+
+        <item name="colorOnBackground">@color/my_dark_onBackground</item>
+        <item name="colorSurface">@color/my_dark_surface</item>
+        <item name="colorOnSurface">@color/my_dark_onSurface</item>
+        <!-- Add more color overrides as needed -->
+    </style>
+
+    <!-- App theme using the base dark theme -->
+    <style name="Theme.BinnyAppKt" parent="Base.Theme.BinnyAppKt" />
+
+</resources>

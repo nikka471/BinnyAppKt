@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:material="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent"
+    android:background="#FFF8F0">
+
+    <TextView
+        android:id="@+id/tvCount"
+        android:text="0"
+        android:textSize="64sp"
+        android:textStyle="bold"
+        android:textColor="?attr/colorOnSurface"
+        android:layout_marginBottom="48dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDecrement"
+            android:text="-"
+            android:textSize="36sp"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            material:cornerRadius="48dp"
+            material:iconGravity="textStart"
+            android:elevation="50dp"
+            style="@style/Widget.Material3.Button.ElevatedButton"
+            android:layout_marginEnd="24dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnIncrement"
+            android:text="+"
+            android:textSize="36sp"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            material:cornerRadius="48dp"
+            style="@style/Widget.Material3.Button.ElevatedButton" />
+
+    </LinearLayout>
+
+</LinearLayout>
+
